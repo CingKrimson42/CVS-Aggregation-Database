@@ -190,12 +190,12 @@ def createDB(database, sql_statements):
                     "affected": cve.get("affected",[]),
                     "metrics": cve["metrics"],
 
-                    "baseScore": cve["metrics"]["cvssMetricV31"][1]["cvssData"]["baseScore"],
-                    "baseSeverity": cve["metrics"]["cvssMetricV31"][1]["cvssData"]["baseSeverity"],
-                    "attackVector": cve["metrics"]["cvssMetricV31"][1]["cvssData"]["attackVector"],
-                    "privilegesRequired": cve["metrics"]["cvssMetricV31"][1]["cvssData"]["privilegesRequired"],
-                    "exploitabilityScore": cve["metrics"]["cvssMetricV31"][1]["exploitabilityScore"],
-                    "impactScore": cve["metrics"]["cvssMetricV31"][1]["impactScore"],
+                    "baseScore": cve["metrics"]["cvssMetricV31"][0]["cvssData"]["baseScore"],
+                    "baseSeverity": cve["metrics"]["cvssMetricV31"][0]["cvssData"]["baseSeverity"],
+                    "attackVector": cve["metrics"]["cvssMetricV31"][0]["cvssData"]["attackVector"],
+                    "privilegesRequired": cve["metrics"]["cvssMetricV31"][0]["cvssData"]["privilegesRequired"],
+                    "exploitabilityScore": cve["metrics"]["cvssMetricV31"][0]["exploitabilityScore"],
+                    "impactScore": cve["metrics"]["cvssMetricV31"][0]["impactScore"],
 
 
 
